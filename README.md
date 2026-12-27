@@ -69,7 +69,7 @@ flowchart LR
 
 ## 🚀 How to Use This Vault
 
-### 1. In Obsidian (Instant 2nd Brain 🧠)
+### 1. In Obsidian
 ```bash
 git clone https://github.com/healmiy/ArchAive.git
 ```
@@ -78,7 +78,7 @@ Open Obsidian $\to$ **Open folder as vault** $\to$ Select `ArchAive`. Done. Grap
 ### 2. In AI & RAG (NotebookLM, Claude, ChatGPT 🤖)
 Just drop any `.md` file into **NotebookLM** or your custom RAG pipeline. No chunking errors. No PDF ingestion headaches.
 
-### 3. In the Terminal (Faster Than Light ⚡)
+### 3. In the Terminal
 ```bash
 # Find Section 33(1) deductions in ITA 1967 instantly
 rg "33\(1\)" "Tax Acts/"
