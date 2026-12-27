@@ -86,13 +86,3 @@ rg "33\(1\)" "Tax Acts/"
 # Search all withholding tax rulings
 rg -i "withholding tax" "Public Rulings/"
 ```
-
----
-
-<div align="center">
-
-Crafted with ❤️ by **[@healmiy](https://github.com/healmiy)**
-
-*Free the text. Ditch the PDF.*
-
-</div>
