@@ -2,9 +2,9 @@
 
 <div align="center">
 
-### Clean Markdown over PDFs (great for Obsidian and now AIs)
+### Clean Markdown from PDFs (great for Obsidian and Aigents)
 
-**I turn painful, uncopyable, bloated PDFs into clean, aesthetic, AI-ready `.md` files.**
+**turn bloated PDFs into clean, aesthetic, AI ready `.md` files.**
 
 [![Format](https://img.shields.io/badge/Format-Clean_Markdown-black?style=for-the-badge&logo=markdown)](https://commonmark.org/)
 [![Obsidian Ready](https://img.shields.io/badge/Vault-Obsidian_Ready-7C3AED?style=for-the-badge&logo=obsidian)](https://obsidian.md/)
@@ -18,38 +18,21 @@
 ---
 
 ## ⚡ TL;DR
-
-Ever tried copying a table from an official government PDF?  
-Congrats, your clipboard is now abstract art. 🎨💀
-
 **ArchAive** is my personal hobby project where I convert PDFs (focusing on 🇲🇾 Taxation) and rebuild them into clean structured Markdown.
 
 No bloat. No broken tables. Ready for Obsidian note-taking and AI RAG-ing.
 
 > [!NOTE]
 > ### 🚧 Work in Progress (Still Ongoing!)
-> This archive is actively evolving and not yet a finished product:
+> This archive is not a finished output:
 > - **More Acts to come**: Not all Acts and statutory orders related to Malaysian taxation and accounting have been converted/published yet.
 > - **Skill distillation in progress**: Not all converted `.md` files have been QC'ed
 
 ---
 
-## 🥊 The Matchup: Cursed PDF vs. ArchAive
-
-| 💀 The Cursed PDF | 🗿 ArchAive Markdown (`.md`) |
-| :--- | :--- |
-| **Copy-paste disaster** (broken line breaks everywhere) | **Pure plain text** (copies cleanly anywhere) |
-| **Scrambled tables** (calculation ladders get ruined) | **Crisp GitHub pipe tables** (properly formatted) |
-| **LLMs choke on it** (split context, OCR hallucinations) | **AI & RAG ready** (NotebookLM, Claude & GPT feast on it) |
-| **"What changed in the new gazette?"** 🤷‍♂️ (Can't diff) | **`git diff`** shows the exact amended sentence in 0.1s |
-| **Needs heavy PDF bloatware** to open | **Instant** in Obsidian, VS Code, or terminal |
-| **50 MB** scanned file | **40 KB** featherweight file |
-
----
-
 ## 🗃️ What's in the Vault?
 
-A curated arsenal of Malaysia's heaviest statutory & accounting texts:
+A collection of Malaysia's heaviest statutory & accounting texts:
 
 ```
 ArchAive/
@@ -67,7 +50,7 @@ ArchAive/
 
 ---
 
-## 🛠️ The Pipeline (How the Magic Happens)
+## 🛠️ The Pipeline
 
 ```mermaid
 flowchart LR
@@ -103,14 +86,6 @@ rg "33\(1\)" "Tax Acts/"
 # Search all withholding tax rulings
 rg -i "withholding tax" "Public Rulings/"
 ```
-
----
-
-## Any help is appreciated 🤝
-
-Have an unreadable, scanned, or locked PDF you need liberated into clean Markdown?
-- 🐛 **Found a typo / OCR glitch?** Open a [PR or Issue](https://github.com/healmiy/ArchAive/issues).
-- 💡 **Got a doc request?** Drop an issue with the link!
 
 ---
 
